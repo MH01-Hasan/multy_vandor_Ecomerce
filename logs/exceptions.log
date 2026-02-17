@@ -1,0 +1,144 @@
+2026-02-07 21:13:34 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\config\cronJobs.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\config\cronJobs.js:6:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 10:50:36 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\config\cronJobs.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\config\cronJobs.js:6:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 10:51:44 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\config\cronJobs.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\config\cronJobs.js:6:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 10:53:58 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\config\cronJobs.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\config\cronJobs.js:6:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 10:59:10 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\config\cronJobs.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\config\cronJobs.js:6:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 11:08:48 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\controllers\userController.js
+- E:\Ecomerce-Backend\routes\userRoutes.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\controllers\userController.js:7:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 13:26:36 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\controllers\userController.js
+- E:\Ecomerce-Backend\routes\userRoutes.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\controllers\userController.js:7:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 13:28:37 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\controllers\userController.js
+- E:\Ecomerce-Backend\routes\userRoutes.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\controllers\userController.js:7:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 13:29:08 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\controllers\userController.js
+- E:\Ecomerce-Backend\routes\userRoutes.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\controllers\userController.js:7:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+2026-02-08 13:29:38 error: Error: Cannot find module '../utils/emailService'
+Require stack:
+- E:\Ecomerce-Backend\controllers\userController.js
+- E:\Ecomerce-Backend\routes\userRoutes.js
+- E:\Ecomerce-Backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (E:\Ecomerce-Backend\controllers\userController.js:7:23)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
